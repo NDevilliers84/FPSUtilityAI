@@ -3,22 +3,19 @@ using UnityEngine;
 
 namespace ZombieFPS
 {
-    /// <summary>
-    /// Director that does nothing. Replace it with your own IAIDirector implementation.
-    /// </summary>
     public class EmptyDirector : MonoBehaviour, IAIDirector
     {
-        [Header("Intensité (stress du joueur)")] [SerializeField]
-        private float _intensityDecay = 0.04f;
-
+        [Header("Intensité")] 
+        [SerializeField] private float _intensityDecay = 0.04f;
         [SerializeField] private float _damageToIntensity = 0.012f;
         [SerializeField] private float _closeEnemyIntensity = 0.02f;
         [SerializeField] private float _peakThreshold = 0.85f;
         [SerializeField] private float _relaxDuration = 12f;
 
-        [Header("Décision")] [SerializeField] private float _decisionInterval = 0.5f;
+        [Header("Décision")] 
+        [SerializeField] private float _decisionInterval = 0.5f;
         [SerializeField] private float _momentum = 0.1f;
-
+        
         private float _intensity;
         private float _relaxTimer;
         private float _decisionTimer;
