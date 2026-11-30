@@ -10942,10 +10942,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ZombieFPS::ZombieFPS.EmptyDirector
   _intensityDecay: 0.1
-  _damageToIntensity: 0.2
+  _damageToIntensity: 0.05
   _closeEnemyIntensity: 0.1
   _peakThreshold: 0.85
-  _relaxDuration: 7
+  _relaxDuration: 5
   _decisionInterval: 0.5
   _momentum: 0.1
 --- !u!114 &831190255
